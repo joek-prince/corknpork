@@ -1,4 +1,18 @@
+**Week 12** 
 
+| Austen | Skattebo TD |
+| :---: | :---: |
+| Brendan |  |
+| Joe K | Texans Spread |
+| John | Nico Collins anytime TD |
+| Jake |  JSN 100+ receiving |
+| Nick | Kirk Thuggins 2+ TDs |
+| Chris | 49ers ML |
+| Michael | chargers ML |
+| Evan | JJ McCarthy 200+ passing yards |
+| Justin | Justin Jefferson TD  |
+| Steve | Bijan rob TD  |
+| Matt |  Jamar Chase TD  |
 
 **Week 11** 
 
