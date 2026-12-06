@@ -1,3 +1,19 @@
+**Week 13**
+
+| Austen | Steelers ML |
+| :---: | :---: |
+| Brendan | Eagles ML |
+| Joe K | lions \-6.5 |
+| John | Titans \+3.5 |
+| Jake | jags bears over |
+| Nick | dolphins \+16.5 |
+| Chris |  |
+| Michael | Bills ML |
+| Evan | Bengals \-7 |
+| Justin |  |
+| Steve |  |
+| Matt | Gibbs TD |
+
 **Week 12** 
 
 | Austen | Skattebo TD |
