@@ -112,7 +112,7 @@
 
 **Week 7**
 
-| in Austen | chiefs ML |
+| Austen | chiefs ML ❌ |
 | :---: | :---: |
 | Brendan | Texans ML |
 | Joe K | broncos ml  |
