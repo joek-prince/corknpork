@@ -1,98 +1,114 @@
-**Week 13**
+**Week 14**
 
-| Austen | Steelers ML |
+| Austen |  |
 | :---: | :---: |
-| Brendan | Eagles ML |
-| Joe K | lions \-6.5 |
-| John | Titans \+3.5 |
-| Jake | jags bears over |
-| Nick | dolphins \+16.5 |
+| Brendan |  |
+| Joe K |  |
+| John |  |
+| Jake |  |
+| Nick |  |
 | Chris |  |
-| Michael | Bills ML |
-| Evan | Bengals \-7 |
+| Michael |  |
+| Evan |  |
 | Justin |  |
 | Steve |  |
-| Matt | Gibbs TD |
+| Matt |  |
+
+**Week 13**
+
+| Austen | Steelers ML ✅ |
+| :---: | :---: |
+| Brendan | Eagles ML ❌ |
+| Joe K | lions \-6.5 ✅ |
+| John | Titans \+3.5 ✅ |
+| Jake | jags bears over ❌ |
+| Nick | dolphins \+16.5 ❌ |
+| Chris |  |
+| Michael | Bills ML ❌ |
+| Evan | Bengals \-7 ❌ |
+| Justin |  |
+| Steve |  |
+| Matt | Gibbs TD ✅ |
 
 **Week 12** 
 
-| Austen | Skattebo TD |
+| Austen | Skattebo TD ❌ |
 | :---: | :---: |
 | Brendan |  |
-| Joe K | Texans Spread |
-| John | Nico Collins anytime TD |
-| Jake |  JSN 100+ receiving |
-| Nick | Kirk Thuggins 2+ TDs |
-| Chris | 49ers ML |
-| Michael | chargers ML |
-| Evan | JJ McCarthy 200+ passing yards |
-| Justin | Justin Jefferson TD  |
-| Steve | Bijan rob TD  |
-| Matt |  Jamar Chase TD  |
+| Joe K | Texans Spread ❌ |
+| John | Nico Collins anytime TD ❌ |
+| Jake |  JSN 100+ receiving ✅ |
+| Nick | Kirk Thuggins 2+ TDs ❌ |
+| Chris | 49ers ML ✅ |
+| Michael | chargers ML ❌ |
+| Evan | JJ McCarthy 200+ passing yards ✅ |
+| Justin | Justin Jefferson TD ❌ |
+| Steve | Bijan rob TD ✅ |
+| Matt |  Jamar Chase TD ❌ |
 
 **Week 11** 
 
-| Austen | Steelers \-3.5 |
+| Austen | Steelers \-3.5 ❌ |
 | :---: | :---: |
-| Brendan | Eagles / Steelers Over |
-| Joe K | Broncos spread |
-| John | Gibbs anytime TD |
-| Jake | Saints and Bears under  |
-| Nick | lions \-3.5 |
-| Chris | skatt over 50 rushing |
+| Brendan | Eagles / Steelers Over ❌ |
+| Joe K | Broncos spread ✅ |
+| John | Gibbs anytime TD ✅ |
+| Jake | Saints and Bears under ✅ |
+| Nick | lions \-3.5 ✅ |
+| Chris | skatt over 50 rushing ❌ |
 | Michael |  |
-| Evan | jets chargers over 43.5 |
-| Justin | Chuba Hubbard TD |
-| Steve | d Henry tuddy  |
-| Matt | Emmett Johnson Anythime  |
+| Evan | jets chargers over 43.5 ✅ |
+| Justin | Chuba Hubbard TD ✅ |
+| Steve | d Henry tuddy ✅ |
+| Matt | Emmett Johnson Anythime ✅ |
 
 **Week 10**
 
 | Austen |  |
 | :---: | :---: |
-| Brendan | Kirk Cousins 2+ TDs |
-| Joe K | Panthers \+1.5 |
-| John | Jonathan taylor anytime TD |
-| Jake | bills jets O 50.5 |
-| Nick | Bhayshul Tuten ATTD |
-| Chris | jettas tud |
-| Michael | Chiefs spread  |
-| Evan | Seattle ML |
-| Justin | packers ML |
-| Steve | d Henry tuddy |
-| Matt | James cook anytime |
+| Brendan | Kirk Cousins 2+ TDs ✅ |
+| Joe K | Panthers \+1.5 ✅ |
+| John | Jonathan taylor anytime TD ❌ |
+| Jake | bills jets O 50.5 ❌ |
+| Nick | Bhayshul Tuten ATTD ✅ |
+| Chris | jettas tud ❌ |
+| Michael | Chiefs spread ✅ |
+| Evan | Seattle ML ✅ |
+| Justin | packers ML ❌ |
+| Steve | d Henry tuddy ✅ |
+| Matt | James cook anytime ✅ |
 
 **Week 9**
 
-| Austen | giants \-3 |
+| Austen | giants \-3 ✅ |
 | :---: | :---: |
-| Brendan | Eagles / Giants over 42.5 |
-| Joe K | broncos ML |
-| John | Ken Walker anytime TD |
-| Jake | over Bucs  |
-| Nick | rams \-4.5 |
-| Chris | Cards \+8.5 |
-| Michael | Patriots ML |
-| Evan | Lions \-6.5 |
-| Justin | bills ML |
-| Steve | Bijan rob tuddy  |
-| Matt | golden anytime |
+| Brendan | Eagles / Giants over 42.5 ❌ |
+| Joe K | broncos ML ✅ |
+| John | Ken Walker anytime TD ✅ |
+| Jake | over Bucs ✅ |
+| Nick | rams \-4.5 ✅ |
+| Chris | Cards \+8.5 ❌ |
+| Michael | Patriots ML ❌ |
+| Evan | Lions \-6.5 ✅ |
+| Justin | bills ML ✅ |
+| Steve | Bijan rob tuddy ✅ |
+| Matt | golden anytime ✅ |
 
 **HenryWeek 8**
 
-| Austen | Bears ML |
+| Austen | Bears ML ✅ |
 | :---: | :---: |
-| Brendan | Cowboys ML |
-| Joe K | Broncos Ml  |
-| John | Cowboys Cardinals Over |
-| Jake | Josh Allen (pistachio farmer) 260+ passing yards |
-| Nick | Tee Higgins 72.5 Receiving Yards |
-| Chris | Khalil Shakir 50+ |
-| Michael | Jaguars \-7.5 (or whatever current spread is) |
-| Evan | Bucs ML |
-| Justin | Bills ML |
-| Steve | Henry TD |
-| Matt | ceedee lamb anytime |
+| Brendan | Cowboys ML ❌ |
+| Joe K | Broncos Ml ✅ |
+| John | Cowboys Cardinals Over ✅ |
+| Jake | Josh Allen (pistachio farmer) 260+ passing yards ✅ |
+| Nick | Tee Higgins 72.5 Receiving Yards ✅ |
+| Chris | Khalil Shakir 50+ ✅ |
+| Michael | Jaguars \-7.5 (or whatever current spread is) ✅ |
+| Evan | Bucs ML ✅ |
+| Justin | Bills ML ✅ |
+| Steve | Henry TD ✅ |
+| Matt | ceedee lamb anytime ❌ |
 
 **Week 7**
 
