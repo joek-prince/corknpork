@@ -287,6 +287,7 @@ select{min-height:42px;font-family:var(--font-head);font-weight:600;font-size:16
 .betline b{font-weight:800}
 .betline .cov{flex-basis:100%;color:var(--muted);font-family:var(--font-body);font-size:13px}
 .chip.gold{background:var(--gold);color:#1A1406}
+.lineup-alert{margin:2px 12px 0;color:var(--loss);font-weight:600;font-size:13.5px}
 details.left summary{cursor:pointer;color:var(--ink);font-weight:600;min-height:28px;display:flex;align-items:center;list-style:none}
 details.left summary::-webkit-details-marker{display:none}
 details.left summary::before{content:"▸";margin-right:6px;color:var(--gold)}
@@ -844,6 +845,7 @@ function poCard(g, bet){
     ${st === 'final' ? '' : `<div class="wp" role="img" aria-label="Win chances: ${esc(tm(g.h).team)} ${wh}%, ${esc(tm(g.a).team)} ${100 - wh}%"><span>${wh}%</span><div class="split"><i style="width:${wh}%"></i><i style="width:${100 - wh}%"></i></div><span>${100 - wh}%</span></div>
     <div class="proj">${st === 'pre' ? `Projected ${f1(g.hFin)}–${f1(g.aFin)}` : `Projected final ${f1(g.hFin)}–${f1(g.aFin)}`}</div>`}
     ${line}
+    ${Object.entries(g.short || {}).map(([id, n]) => `<div class="lineup-alert">Lineup check: ${esc(tm(+id).team)} has ${n} of ${PO.lineupN || 9} starters set right now. These odds assume the lineup gets filled.</div>`).join('')}
     <div class="meta">${banked.length ? `<span>Already banked: ${banked.map(p => `${esc(p.name)} <span class="num">${f1(p.pts)}</span>`).join(', ')}</span>` : ''}
       ${st === 'final' ? '' : `<details class="left"><summary>Who's left</summary>${leftTxt(g.h, g.hLeft)}${leftTxt(g.a, g.aLeft)}</details>`}
       <span>${res(g.h)} · ${res(g.a)}</span>${series ? `<span>${series}</span>` : ''}</div>

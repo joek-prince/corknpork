@@ -133,6 +133,17 @@ def build(D, OWN, seasons_out, owners_out, h2h, lines_path):
                 if ls:
                     live[tm] = ls
 
+    # a lineup with empty or zero-projection slots before its games start is usually a manager mid-edit, not a
+    # forfeit: odds assume a full lineup at the team's usual strength, and the page flags it
+    lineup_n = max((len(v[4]) for v in live.values()), default=9)
+    short = {}
+    for tm, L in live.items():
+        set_n = sum(1 for p in L[4] if p['proj'] > 0 or p['pts'] or p['state'] != 'pre')
+        if set_n < lineup_n and L[0] + L[1] < 0.8 * strength[tm]:
+            short[tm] = set_n
+            L[1] = max(L[1], strength[tm] - L[0])
+            L[2] = max(L[2], WEEK_SD ** 2)
+
     # ---------- current-week games with win odds ----------
     games = []
     for wk_, h, hp, a, ap, win, tier in sched:
@@ -142,13 +153,14 @@ def build(D, OWN, seasons_out, owners_out, h2h, lines_path):
             H, A = live[h], live[a]
             hf, af = H[0] + H[1], A[0] + A[1]
             sd = math.sqrt(H[2] + A[2]) or 0.01
-            p_h = phi((hf - af) / sd) if (H[3] or A[3]) else (1.0 if H[0] > A[0] else 0.0 if H[0] < A[0] else 0.5)
-            done = not H[3] and not A[3]
+            p_h = phi((hf - af) / sd) if (H[3] or A[3] or h in short or a in short) else (1.0 if H[0] > A[0] else 0.0 if H[0] < A[0] else 0.5)
+            done = not H[3] and not A[3] and h not in short and a not in short
             games.append({'wk': wk_, 'tier': tier, 'h': h, 'a': a, 'hp': round(H[0], 2), 'ap': round(A[0], 2),
                           'hFin': round(hf, 1), 'aFin': round(af, 1), 'pH': round(p_h, 4), 'sd': round(sd, 1),
                           'hLeft': H[3], 'aLeft': A[3], 'hN': len(H[4]), 'aN': len(A[4]),
                           'hDone': [p for p in H[4] if p['state'] == 'post'], 'aDone': [p for p in A[4] if p['state'] == 'post'],
-                          'final': done or win in ('H', 'A', 'T'), 'win': win})
+                          'final': done or win in ('H', 'A', 'T'), 'win': win,
+                          'short': {str(t): short[t] for t in (h, a) if t in short}})
         else:
             games.append({'wk': wk_, 'tier': tier, 'h': h, 'a': a, 'hp': hp, 'ap': ap, 'win': win, 'final': win in ('H', 'A', 'T')})
 
@@ -478,7 +490,7 @@ def build(D, OWN, seasons_out, owners_out, h2h, lines_path):
             'games': games, 'odds': {str(k): v for k, v in odds.items()}, 'nRounds': n_rounds,
             'slots': [[g[1], g[3]] for g in slots], 'mud': mud, 'lore': lore, 'lines': graded, 'model': model,
             'next': when, 'asOf': nfl.get('asOf') if nfl.get('wk') == po_week else None, 'teams': {str(k): v for k, v in teams.items()},
-            'weekSd': round(WEEK_SD, 1),
+            'weekSd': round(WEEK_SD, 1), 'lineupN': lineup_n,
             'h2h': {f"{g['h']}-{g['a']}": h2h[(T[g['h']][2], T[g['a']][2])][:2] for g in games}}
 
 
