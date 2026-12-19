@@ -288,6 +288,7 @@ select{min-height:42px;font-family:var(--font-head);font-weight:600;font-size:16
 .betline .cov{flex-basis:100%;color:var(--muted);font-family:var(--font-body);font-size:13px}
 .chip.gold{background:var(--gold);color:#1A1406}
 .lineup-alert{margin:2px 12px 0;color:var(--loss);font-weight:600;font-size:13.5px}
+#po-mud .lineup-alert{margin:0}
 details.left summary{cursor:pointer;color:var(--ink);font-weight:600;min-height:28px;display:flex;align-items:center;list-style:none}
 details.left summary::-webkit-details-marker{display:none}
 details.left summary::before{content:"▸";margin-right:6px;color:var(--gold)}
@@ -977,11 +978,12 @@ function renderPlayoffs(){
   // the Mud
   if (PO.mud) {
     const M = PO.mud;
+    const mShort = mGames.flatMap(g => Object.entries(g.short || {})).map(([id, n]) => `<div class="lineup-alert">Lineup check: ${esc(tm(+id).team)} has ${n} of ${PO.lineupN || 9} starters set right now. These odds assume the lineup gets filled.</div>`).join('');
     const mg = mGames.map(g => `<span>${esc(AB(g.h))} <b class="num">${f1(g.hp)}</b> · ${esc(AB(g.a))} <b class="num">${f1(g.ap)}</b> <span class="muted">(proj ${f1(g.hFin)}–${f1(g.aFin)})</span></span>`).join('');
     parts.push(blk('The Mud', `Seeds ${R.poTeams + 1} and down. Head-to-head doesn't matter here: the lowest total over all ${M.weeks} playoff weeks loses the Mud.`,
       `<div class="tbl-wrap"><table class="sticky1"><caption class="sr">The Mud</caption><thead><tr><th class="l" scope="col">Team</th><th scope="col">Points so far</th><th scope="col">Projected total</th><th scope="col">Chance to lose it</th></tr></thead><tbody>${
         M.rows.map((r, i) => `<tr ${dO(tm(r.tm).owner)}>${tcell(tm(r.tm).team, tm(r.tm).owner, r.tm)}<td>${f1(r.sofar)}</td><td>${f1(r.proj)}</td><td class="pc mud ${i === 0 ? 'worst' : ''}" style="--p:${(r.pLose * 100).toFixed(1)}%"><span>${pctT(r.pLose)}</span></td></tr>`).join('')
-      }</tbody></table></div>${mg ? `<p class="note mudg">This week: ${mg}</p>` : ''}`, '', 'po-mud'));
+      }</tbody></table></div>${mShort}${mg ? `<p class="note mudg">This week: ${mg}</p>` : ''}`, '', 'po-mud'));
   }
 
   if (PO.lore.length) {
