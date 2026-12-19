@@ -1,0 +1,278 @@
+{
+ "15": {
+  "posted": "Fri Dec 18, 11:45 PM ET",
+  "games": [
+   {
+    "fav": 5,
+    "dog": 2,
+    "tier": "W",
+    "spread": 12.5,
+    "mlFav": "-225",
+    "mlDog": "+180",
+    "total": 223.5
+   },
+   {
+    "fav": 6,
+    "dog": 8,
+    "tier": "W",
+    "spread": 13.5,
+    "mlFav": "-210",
+    "mlDog": "+175",
+    "total": 225.5
+   },
+   {
+    "fav": 9,
+    "dog": 3,
+    "tier": "W",
+    "spread": 6.5,
+    "mlFav": "-145",
+    "mlDog": "+120",
+    "total": 221.5
+   },
+   {
+    "fav": 10,
+    "dog": 11,
+    "tier": "W",
+    "spread": 28.5,
+    "mlFav": "-650",
+    "mlDog": "+475",
+    "total": 219.5
+   },
+   {
+    "fav": 7,
+    "dog": 4,
+    "tier": "L",
+    "spread": 12.5,
+    "mlFav": "-200",
+    "mlDog": "+170",
+    "total": 226.5
+   },
+   {
+    "fav": 1,
+    "dog": 12,
+    "tier": "L",
+    "spread": 20.5,
+    "mlFav": "-325",
+    "mlDog": "+260",
+    "total": 211.5
+   }
+  ],
+  "title": [
+   [
+    5,
+    "+250"
+   ],
+   [
+    10,
+    "+300"
+   ],
+   [
+    9,
+    "+600"
+   ],
+   [
+    6,
+    "+650"
+   ],
+   [
+    3,
+    "+1350"
+   ],
+   [
+    2,
+    "+1800"
+   ],
+   [
+    8,
+    "+1950"
+   ],
+   [
+    11,
+    "+8500"
+   ]
+  ],
+  "mud": [
+   [
+    12,
+    "-250"
+   ],
+   [
+    4,
+    "+500"
+   ],
+   [
+    1,
+    "+1050"
+   ],
+   [
+    7,
+    "+2000"
+   ]
+  ],
+  "props": [
+   {
+    "kind": "player_ou",
+    "label": "BEAN's Friday-night QB",
+    "name": "Geno Smith",
+    "tm": 2,
+    "line": 16.5,
+    "proj": 17.06,
+    "over": "-110",
+    "under": "-110"
+   },
+   {
+    "kind": "player_ou",
+    "label": "MD's late lineup swap",
+    "name": "Jahmyr Gibbs",
+    "tm": 5,
+    "line": 19.5,
+    "proj": 19.88,
+    "over": "-110",
+    "under": "-110"
+   },
+   {
+    "kind": "player_ou",
+    "label": "BYNO's only hope",
+    "name": "Ja'Marr Chase",
+    "tm": 11,
+    "line": 17.5,
+    "proj": 17.8,
+    "over": "-110",
+    "under": "-110"
+   },
+   {
+    "kind": "player_ou",
+    "label": "JK's QB",
+    "name": "Bo Nix",
+    "tm": 6,
+    "line": 18.5,
+    "proj": 18.91,
+    "over": "-110",
+    "under": "-110"
+   },
+   {
+    "kind": "week_high",
+    "label": "Top score of Week 15",
+    "odds": [
+     [
+      7,
+      "+500"
+     ],
+     [
+      6,
+      "+550"
+     ],
+     [
+      10,
+      "+550"
+     ],
+     [
+      5,
+      "+650"
+     ],
+     [
+      1,
+      "+700"
+     ],
+     [
+      "field",
+      "+275"
+     ]
+    ]
+   },
+   {
+    "kind": "week_low",
+    "label": "Bottom score of Week 15",
+    "odds": [
+     [
+      11,
+      "+375"
+     ],
+     [
+      12,
+      "+425"
+     ],
+     [
+      2,
+      "+900"
+     ],
+     [
+      8,
+      "+950"
+     ],
+     [
+      3,
+      "+1000"
+     ],
+     [
+      "field",
+      "+225"
+     ]
+    ]
+   },
+   {
+    "kind": "any_close",
+    "label": "Any bracket game decided by under 5 points",
+    "under": 5,
+    "yes": "+145",
+    "no": "-175"
+   },
+   {
+    "kind": "max_margin",
+    "label": "Biggest bracket-game margin",
+    "line": 47.5,
+    "over": "-110",
+    "under": "-110"
+   },
+   {
+    "kind": "player_h2h",
+    "label": "QB duel, MC vs PP",
+    "a": "Joe Burrow",
+    "b": "Jordan Love",
+    "tmA": 3,
+    "tmB": 9,
+    "mlA": "-130",
+    "mlB": "+105"
+   },
+   {
+    "kind": "player_h2h",
+    "label": "RB duel, SZ vs JK",
+    "a": "Bijan Robinson",
+    "b": "Jonah Coleman",
+    "tmA": 8,
+    "tmB": 6,
+    "mlA": "-110",
+    "mlB": "-110"
+   },
+   {
+    "kind": "player_h2h",
+    "label": "Best player in MD vs BEAN",
+    "a": "Jaxon Smith-Njigba",
+    "b": "Chuba Hubbard",
+    "tmA": 2,
+    "tmB": 5,
+    "mlA": "+120",
+    "mlB": "-145"
+   },
+   {
+    "kind": "repeat",
+    "label": "Someone becomes the first two-time champion (MD, MC or BYNO)",
+    "yes": "+115",
+    "no": "-140",
+    "tms": [
+     5,
+     9,
+     11
+    ]
+   },
+   {
+    "kind": "one_seed",
+    "label": "The 1 seed finally wins it (MD)",
+    "yes": "+225",
+    "no": "-275",
+    "tm": 5
+   }
+  ],
+  "note": "Round 1 lines from ESPN's Week 15 projections, with Thursday night's points already counted. MD's line moved from -0.5 to -12.5 after Mike added Jahmyr Gibbs."
+ }
+}

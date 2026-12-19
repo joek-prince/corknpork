@@ -65,9 +65,18 @@ async function buildData(getJSON, opts) {
   }
   const previewWeek = doneWeeks < C.regWeeks && C.sch.some(m => m[0] === doneWeeks + 1) ? doneWeeks + 1 : null;
 
+  // ---- playoffs: once the regular season is over, which playoff weeks are finished and which is being played ----
+  const poWeeks = [...new Set(C.sch.filter(m => m[0] > C.regWeeks).map(m => m[0]))].sort((a, b) => a - b);
+  let poDone = 0;
+  for (const w of poWeeks) {
+    const g = C.sch.filter(m => m[0] === w);
+    if (g.length && g.every(m => m[5] && m[5] !== 'UNDECIDED')) poDone = w; else break;
+  }
+  const poWeek = doneWeeks >= C.regWeeks ? (poWeeks.find(w => w > poDone) || null) : null;
+
   // ---- current season week by week: lineups, actual and projected points ----
   const wkRaw = {}, pinfo = {};
-  const lastWeek = previewWeek || doneWeeks;
+  const lastWeek = previewWeek || poWeek || Math.max(doneWeeks, poDone);
   for (let w = 1; w <= lastWeek; w++) {
     const j = await get(cur, ['mMatchupScore', 'mBoxscore'], `&scoringPeriodId=${w}`,
       { 'X-Fantasy-Filter': JSON.stringify({ schedule: { filterMatchupPeriodIds: { value: [w] } } }) });
@@ -141,11 +150,11 @@ async function buildData(getJSON, opts) {
       const topB = [...bn].sort((a, b) => (b[2] || 0) - (a[2] || 0))[0];
       const topP = [...st].sort((a, b) => (b[3] || 0) - (a[3] || 0))[0];
       const inj = st.filter(e => e[4] && !['ACTIVE', 'NORMAL'].includes(e[4])).map(e => [nm(e), e[4]]);
-      wk[w][tid] = +w <= doneWeeks
+      wk[w][tid] = (+w <= doneWeeks || (+w > C.regWeeks && +w <= poDone))
         ? { a: r1(o.total), p: r1(projSum), o: r1(opt(o.e)), top: [nm(top), r1(top ? top[2] : 0)], bench: [nm(topB), r1(topB ? topB[2] : 0)] }
         : { p: r1(projSum), topP: [nm(topP), r1(topP ? topP[3] : 0)], inj,
-            // in-progress week: live total and each starter as [name, NFL proTeamId, points so far, projected]
-            a: r1(st.reduce((a, e) => a + (e[2] || 0), 0)), live: st.map(e => [nm(e), (pinfo[e[0]] || [])[2] || 0, e[2] || 0, e[3]]) };
+            // in-progress week: live total and each starter as [name, NFL proTeamId, points so far, projected, position id]
+            a: r1(st.reduce((a, e) => a + (e[2] || 0), 0)), live: st.map(e => [nm(e), (pinfo[e[0]] || [])[2] || 0, e[2] || 0, e[3], (pinfo[e[0]] || [])[1] || 0]) };
     }
   }
 
@@ -168,6 +177,6 @@ async function buildData(getJSON, opts) {
     };
   }
   return { league: H[cur].name, asOf: opts.today, curWeek: previewWeek || doneWeeks + 1, owners, seasons: out, draft, wk,
-    current: cur, doneWeeks, previewWeek, nfl };
+    current: cur, doneWeeks, previewWeek, poWeek, poDone, nfl };
 }
 if (typeof module !== 'undefined') module.exports = { buildData };

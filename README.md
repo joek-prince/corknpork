@@ -1,6 +1,6 @@
 # corknpork.net
 
-The Cork n' Pork fantasy football Hall of Fame: weekly recap and preview, the weekly bet, champions, records, rivalries, drafts and owner pages. It rebuilds itself from ESPN and the league bet doc after each slate of games: Sunday after the 1 o'clock and 4 o'clock games, after Sunday night, Monday night and Thursday night football, Tuesday morning for stat corrections, and Thursday afternoon for projections and bet picks.
+The Cork n' Pork fantasy football Hall of Fame: weekly recap and preview, the weekly bet, champions, records, rivalries, drafts and owner pages. It rebuilds itself from ESPN and the league bet doc after each slate of games: Sunday after the 1 o'clock and 4 o'clock games, after Sunday night, Monday night and Thursday night football (and Saturday games in December), Tuesday morning for stat corrections, and Thursday afternoon for projections and bet picks.
 
 ## How it updates
 
@@ -29,6 +29,19 @@ If an update fails (expired ESPN cookies, the bet doc unreachable, Pages not pub
 3. Run **Update corknpork.net** with "Also send a test message to Slack" ticked to check it.
 
 Without the secret the alert job just logs what it would have sent.
+
+## The playoffs page
+
+Once the regular season ends, a **Playoffs** tab leads the site: live scores for the round being played with each team's chance to advance, the sportsbook (spreads, moneylines, totals and props, graded as games finish), title odds from 20,000 simulations of the bracket, the Mud race and storylines pulled from league history. `scripts/playoffs.py` does the math; how the model works is written at the top of that file and under "How the odds and lines work" on the page.
+
+Posted lines live in `data/playoff-lines.json`, one entry per week. To post a new round once lineups are mostly set:
+
+```
+python3 scripts/compute.py data/league.json build/results.json
+python3 scripts/post_lines.py build/results.json
+```
+
+That freezes the model's current lines for the week (it won't overwrite a posted week without `--force`). Edit the JSON by hand to move a single line or add a prop, then commit it. Settled props are written back into the same file so results stick after the week's live data rolls off.
 
 ## The commissioner's report
 

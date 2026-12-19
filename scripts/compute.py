@@ -616,6 +616,14 @@ cur_out['bracket'] = [[wk, h, (r2(hp) if win != 'U' else None), a, (r2(ap) if (a
                       for wk, h, hp, a, ap, win, tier in S['s'] if tier == 'W']
 cur_out['seasonDone'] = CUR in DONE_YEARS
 
+# ---------- the playoffs page (scripts/playoffs.py): live round, odds, the Mud, posted lines, storylines ----------
+cur_out['playoffs'] = None
+if DONE_WEEKS >= S['reg'] and any(g[0] > S['reg'] for g in S['s']):
+    import os as _os
+    import playoffs as _po
+    cur_out['playoffs'] = _po.build(D, OWN, seasons_out, owners_out, h2h,
+                                    _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'data', 'playoff-lines.json'))
+
 # ---------- weekly bet (from the league's Google Doc) ----------
 import os
 from collections import Counter

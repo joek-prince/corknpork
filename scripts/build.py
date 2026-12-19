@@ -15,7 +15,11 @@ R = json.load(open(src))
 tpl = open(os.path.join(os.path.dirname(__file__), '..', 'site', 'template.html')).read()
 
 first = R['seasons'][0]['year']
-if R['cur']['seasonDone']:
+PO = R['cur'].get('playoffs')
+if PO and PO.get('week') and not R['cur']['seasonDone']:
+    rn = PO['roundOf'].get(str(PO['week']), 'Playoffs')
+    desc = f"Playoffs, {rn.lower()}: live scores, the betting lines, title odds and the Mud."
+elif R['cur']['seasonDone']:
     desc = f"The {R['current']} season is in the books. Champions, records and rivalries since {first}."
 elif R['doneWeeks'] == 0:
     desc = f"The {R['current']} season is about to start. Champions, records and rivalries since {first}."
