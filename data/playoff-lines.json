@@ -138,7 +138,9 @@
     "line": 17.5,
     "proj": 17.8,
     "over": "-110",
-    "under": "-110"
+    "under": "-110",
+    "res": "over",
+    "pts": 22.6
    },
    {
     "kind": "player_ou",
@@ -232,7 +234,10 @@
     "tmA": 3,
     "tmB": 9,
     "mlA": "-130",
-    "mlB": "+105"
+    "mlB": "+105",
+    "res": "b",
+    "ptsA": 16.18,
+    "ptsB": 27.3
    },
    {
     "kind": "player_h2h",
@@ -252,7 +257,10 @@
     "tmA": 2,
     "tmB": 5,
     "mlA": "+120",
-    "mlB": "-145"
+    "mlB": "-145",
+    "res": "b",
+    "ptsA": 15,
+    "ptsB": 24.5
    },
    {
     "kind": "repeat",
