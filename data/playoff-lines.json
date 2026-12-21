@@ -130,7 +130,9 @@
     "line": 19.5,
     "proj": 19.88,
     "over": "-110",
-    "under": "-110"
+    "under": "-110",
+    "res": "over",
+    "pts": 28.7
    },
    {
     "kind": "player_ou",
