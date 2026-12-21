@@ -118,7 +118,9 @@
     "line": 16.5,
     "proj": 17.06,
     "over": "-110",
-    "under": "-110"
+    "under": "-110",
+    "res": "under",
+    "pts": 12.34
    },
    {
     "kind": "player_ou",
@@ -150,7 +152,9 @@
     "line": 18.5,
     "proj": 18.91,
     "over": "-110",
-    "under": "-110"
+    "under": "-110",
+    "res": "over",
+    "pts": 21.04
    },
    {
     "kind": "week_high",
@@ -247,7 +251,10 @@
     "tmA": 8,
     "tmB": 6,
     "mlA": "-110",
-    "mlB": "-110"
+    "mlB": "-110",
+    "res": "b",
+    "ptsA": 10,
+    "ptsB": 16.2
    },
    {
     "kind": "player_h2h",
