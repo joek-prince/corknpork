@@ -186,7 +186,10 @@
       "field",
       "+275"
      ]
-    ]
+    ],
+    "res": 5,
+    "leader": 5,
+    "leaderFin": 138.5
    },
    {
     "kind": "week_low",
@@ -216,21 +219,36 @@
       "field",
       "+225"
      ]
-    ]
+    ],
+    "res": 7,
+    "leader": 7,
+    "leaderFin": 72.8
    },
    {
     "kind": "any_close",
     "label": "Any bracket game decided by under 5 points",
     "under": 5,
     "yes": "+145",
-    "no": "-175"
+    "no": "-175",
+    "res": "yes",
+    "closest": [
+     10,
+     11,
+     2.4
+    ]
    },
    {
     "kind": "max_margin",
     "label": "Biggest bracket-game margin",
     "line": 47.5,
     "over": "-110",
-    "under": "-110"
+    "under": "-110",
+    "res": "over",
+    "biggest": [
+     5,
+     2,
+     53.3
+    ]
    },
    {
     "kind": "player_h2h",
